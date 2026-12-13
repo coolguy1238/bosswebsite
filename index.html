@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0D3B1F">
 <title>Khaak al Na'layn Sharif</title>
 <meta name="description" content="A space dedicated to sacred knowledge, the love of the Prophet ﷺ, and the illuminated path of the Awliya Allah.">
 <meta name="referrer" content="no-referrer-when-downgrade">
@@ -137,7 +136,7 @@
   });
 </script>
 
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -181,7 +180,7 @@ body{background:var(--cream);color:var(--text-dark);font-family:'EB Garamond',Ge
 
 /* ── HAMBURGER OVERLAY NAV (Dar al Zahra style) ── */
 .hamburger-btn{background:none;border:none;cursor:pointer;padding:0.6rem 0.8rem;display:flex;flex-direction:column;gap:5px;z-index:1001;position:relative}
-.hamburger-btn span{display:block;width:24px;height:2px;background:var(--gold-light);border-radius:2px;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.hamburger-btn span{display:block;width:24px;height:2px;background:var(--gold-light);border-radius:2px;transition:all 0.3s}
 .hamburger-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .hamburger-btn.open span:nth-child(2){opacity:0}
 .hamburger-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
@@ -196,16 +195,16 @@ body{background:var(--cream);color:var(--text-dark);font-family:'EB Garamond',Ge
 .side-menu-title{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.12em;color:var(--gold);opacity:0.85}
 
 .side-menu-section{padding:0.75rem 0}
-.side-menu-section-label{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.55;padding:0.25rem 1.25rem;}
-.side-menu-item{display:flex;align-items:center;gap:0.65rem;padding:0.65rem 1.25rem;cursor:pointer;transition:background 0.15s;border:none;background:none;width:100%;text-align:left;color:var(--gold-light);font-family:'EB Garamond',Georgia,serif;font-size:0.98rem;letter-spacing:0.04em;opacity:0.85}
+.side-menu-section-label{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.18em;color:var(--gold);opacity:0.55;padding:0.25rem 1.25rem;text-transform:uppercase}
+.side-menu-item{display:flex;align-items:center;gap:0.65rem;padding:0.65rem 1.25rem;cursor:pointer;transition:background 0.15s;border:none;background:none;width:100%;text-align:left;color:var(--gold-light);font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.07em;opacity:0.85}
 .side-menu-item:hover,.side-menu-item.active{background:rgba(201,168,76,0.12);opacity:1;color:var(--gold)}
 .side-menu-item .menu-icon{font-size:0.95rem;flex-shrink:0}
 .side-menu-divider{border:none;border-top:1px solid rgba(201,168,76,0.15);margin:0.35rem 1.25rem}
 .side-menu-prayer-mini{padding:0.75rem 1.25rem;background:rgba(201,168,76,0.07);border-top:1px solid rgba(201,168,76,0.15)}
-.side-menu-prayer-mini-title{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.7;margin-bottom:0.5rem}
+.side-menu-prayer-mini-title{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.15em;color:var(--gold);opacity:0.7;margin-bottom:0.5rem}
 .prayer-mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:0.25rem 0.5rem}
 .prayer-mini-item{font-size:0.75rem;color:var(--gold-light);opacity:0.85}
-.prayer-mini-item span{color:var(--gold);font-family:'EB Garamond',Georgia,serif;font-size:0.91rem}
+.prayer-mini-item span{color:var(--gold);font-family:'Cinzel',serif;font-size:0.7rem}
 
 /* ── SITE HEADER ── */
 .site-header{background:var(--green-deep);border-bottom:3px solid var(--gold);position:relative;overflow:hidden;transition:background 0.3s}
@@ -218,7 +217,7 @@ body{background:var(--cream);color:var(--text-dark);font-family:'EB Garamond',Ge
 .header-rule{display:flex;align-items:center;gap:0.75rem;margin:1rem auto 0;max-width:400px;justify-content:center}
 .header-rule::before,.header-rule::after{content:'';flex:1;height:1px;background:var(--gold);opacity:0.45}
 .header-spacer{flex:1}
-.header-admin-btn{background:none;border:1px solid rgba(201,168,76,0.3);border-radius:2px;font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--gold-light);padding:0.35rem 0.75rem;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out);white-space:nowrap;opacity:0;pointer-events:none;user-select:none}
+.header-admin-btn{background:none;border:1px solid rgba(201,168,76,0.3);border-radius:2px;font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.1em;color:var(--gold-light);padding:0.35rem 0.75rem;cursor:pointer;transition:all 0.2s;white-space:nowrap;opacity:0;pointer-events:none;user-select:none}
 .header-admin-btn:hover{background:rgba(201,168,76,0.15);color:var(--gold)}
 .header-admin-btn.logged-in{border-color:var(--gold);color:var(--gold);opacity:1;pointer-events:all}
 .header-admin-btn.revealed{opacity:1;pointer-events:all}
@@ -232,14 +231,14 @@ body.theme-rose .prayer-bar{background:rgba(107,26,26,0.96)}
 body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .prayer-bar-inner{max-width:980px;margin:0 auto;display:flex;align-items:center;gap:0;overflow-x:auto;scrollbar-width:none}
 .prayer-bar-inner::-webkit-scrollbar{display:none}
-.prayer-bar-label{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.7;padding:0 1rem 0 0.75rem;white-space:nowrap;flex-shrink:0}
+.prayer-bar-label{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.14em;color:var(--gold);opacity:0.7;padding:0 1rem 0 0.75rem;white-space:nowrap;flex-shrink:0}
 .prayer-pill{display:flex;flex-direction:column;align-items:center;padding:0.45rem 0.85rem;border-right:1px solid rgba(201,168,76,0.15);flex-shrink:0;cursor:pointer;transition:background 0.15s;position:relative}
 .prayer-pill:last-child{border-right:none}
 .prayer-pill:hover,.prayer-pill.active-prayer{background:rgba(201,168,76,0.12)}
 .prayer-pill.active-prayer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold)}
-.prayer-pill-name{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.75;}
+.prayer-pill-name{font-family:'Cinzel',serif;font-size:0.55rem;letter-spacing:0.12em;color:var(--gold);opacity:0.75;text-transform:uppercase}
 .prayer-pill-time{font-family:'Cinzel',serif;font-size:0.88rem;color:var(--gold-light);font-weight:600;margin-top:1px}
-.prayer-bar-more{margin-left:auto;flex-shrink:0;background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.7;padding:0 0.75rem;cursor:pointer;white-space:nowrap}
+.prayer-bar-more{margin-left:auto;flex-shrink:0;background:none;border:none;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.1em;color:var(--gold);opacity:0.7;padding:0 0.75rem;cursor:pointer;white-space:nowrap}
 .prayer-bar-more:hover{opacity:1}
 
 /* ── LAYOUT ── */
@@ -270,17 +269,17 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .pinned-card-lattice{position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 18px,rgba(201,168,76,0.03) 18px,rgba(201,168,76,0.03) 19px),repeating-linear-gradient(-45deg,transparent,transparent 18px,rgba(201,168,76,0.03) 18px,rgba(201,168,76,0.03) 19px);pointer-events:none}
 .pinned-card-glow{position:absolute;top:-50px;left:50%;transform:translateX(-50%);width:80%;height:160px;background:radial-gradient(ellipse,rgba(201,168,76,0.28) 0%,rgba(201,168,76,0.08) 50%,transparent 70%);pointer-events:none;animation:pinnedInnerGlowAnim 3.5s ease-in-out infinite}
 .pinned-card-inner{position:relative;z-index:1;padding:1.5rem 1.75rem 1.25rem}
-.pinned-badge{display:inline-flex;align-items:center;gap:0.4rem;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.35);border-radius:2px;padding:3px 10px;margin-bottom:0.9rem;}
+.pinned-badge{display:inline-flex;align-items:center;gap:0.4rem;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;color:var(--gold);background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.35);border-radius:2px;padding:3px 10px;margin-bottom:0.9rem;text-transform:uppercase}
 .pinned-badge::before{content:'📌';font-size:0.65rem}
 .pinned-divider-top{height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);margin-bottom:1.1rem;opacity:0.5}
-.pinned-card-category{font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--gold-light);margin-bottom:0.5rem;opacity:0.8;display:flex;align-items:center;gap:0.4rem}
-.pinned-card-category::before{content:'✦';font-size:0.66rem;color:var(--gold)}
+.pinned-card-category{font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.15em;color:var(--gold-light);text-transform:uppercase;margin-bottom:0.5rem;opacity:0.8;display:flex;align-items:center;gap:0.4rem}
+.pinned-card-category::before{content:'✦';font-size:0.4rem;color:var(--gold)}
 .pinned-card-title{font-family:'Cinzel',serif;font-size:1.3rem;color:var(--gold-light);font-weight:700;margin-bottom:0.5rem;line-height:1.35;text-shadow:0 0 20px rgba(201,168,76,0.5),0 0 45px rgba(201,168,76,0.25),0 0 80px rgba(201,168,76,0.1)}
 .pinned-card-meta{font-size:0.78rem;color:rgba(232,201,122,0.6);font-style:italic;margin-bottom:0.85rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap}
 .pinned-card-excerpt{font-size:0.97rem;color:rgba(245,237,208,0.8);line-height:1.75;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .pinned-card-thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid rgba(201,168,76,0.3)}
 .pinned-card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;padding-top:0.85rem;border-top:1px solid rgba(201,168,76,0.2)}
-.pinned-read-more{font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--gold);opacity:0.85}
+.pinned-read-more{font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.12em;color:var(--gold);opacity:0.85}
 .pinned-ornament{display:flex;align-items:center;justify-content:center;gap:0.6rem;margin:0.6rem 0 0.9rem}
 .pinned-ornament-line{flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(201,168,76,0.4));max-width:60px}
 .pinned-ornament-line.right{background:linear-gradient(to left,transparent,rgba(201,168,76,0.4))}
@@ -302,8 +301,8 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='220'%3E%3Ctext x='50%25' y='50%25' font-family='Georgia,serif' font-size='12' fill='rgba(201,168,76,0.07)' text-anchor='middle' dominant-baseline='middle' transform='rotate(-30,160,110)'%3EKhaak al Na%27layn Sharif%3C/text%3E%3C/svg%3E");
   background-repeat:repeat;
 }
-.blog-card-category{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.4rem;display:flex;align-items:center;gap:0.4rem}
-.blog-card-category::before{content:'◆';font-size:0.66rem;color:var(--gold)}
+.blog-card-category{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.15em;color:var(--green-mid);text-transform:uppercase;margin-bottom:0.4rem;display:flex;align-items:center;gap:0.4rem}
+.blog-card-category::before{content:'◆';font-size:0.4rem;color:var(--gold)}
 .blog-card-title{font-family:'Cinzel',serif;font-size:1.15rem;color:var(--card-title);font-weight:600;margin-bottom:0.35rem;line-height:1.35}
 .blog-card-meta{font-size:0.78rem;color:var(--card-meta);font-style:italic;margin-bottom:0.65rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap}
 .blog-card-excerpt{font-size:0.95rem;color:var(--text-mid);line-height:1.65;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -313,7 +312,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 /* ── THUMB FOCUS PICKER ── */
 .thumb-focus-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:2000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem}
 .thumb-focus-overlay.hidden{display:none}
-.thumb-focus-title{font-family:'EB Garamond',Georgia,serif;font-size:1.01rem;letter-spacing:0.04em;color:var(--gold);margin-bottom:0.75rem;text-align:center}
+.thumb-focus-title{font-family:'Cinzel',serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--gold);margin-bottom:0.75rem;text-align:center}
 .thumb-focus-hint{font-family:'EB Garamond',serif;font-size:0.85rem;color:rgba(232,201,122,0.7);margin-bottom:1rem;text-align:center}
 .thumb-focus-stage{position:relative;display:inline-block;cursor:crosshair;user-select:none;max-width:min(90vw,700px);border:2px solid var(--gold);border-radius:2px;overflow:hidden}
 .thumb-focus-stage img{display:block;max-width:100%;max-height:55vh;width:auto;height:auto;pointer-events:none}
@@ -323,14 +322,14 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .thumb-focus-crosshair::after{width:100%;height:2px;top:50%;transform:translateY(-50%)}
 .thumb-focus-crosshair-dot{position:absolute;width:8px;height:8px;background:var(--gold);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px white}
 .thumb-focus-preview{margin-top:1rem;text-align:center}
-.thumb-focus-preview-label{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.7;margin-bottom:0.4rem}
+.thumb-focus-preview-label{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;color:var(--gold);opacity:0.7;margin-bottom:0.4rem}
 .thumb-focus-preview-img{width:240px;height:135px;object-fit:cover;border:1px solid var(--gold);border-radius:2px;display:block;margin:0 auto}
 .thumb-focus-btns{display:flex;gap:0.75rem;margin-top:1rem;flex-wrap:wrap;justify-content:center}
-.read-more{display:inline-block;margin-top:0.75rem;font-family:'EB Garamond',Georgia,serif;font-size:0.91rem;letter-spacing:0.04em;color:var(--gold-dark);border-bottom:1px solid var(--gold);padding-bottom:1px}
+.read-more{display:inline-block;margin-top:0.75rem;font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.1em;color:var(--gold-dark);border-bottom:1px solid var(--gold);padding-bottom:1px}
 
 /* ── LIKE BUTTON ── */
 .blog-card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:0.75rem}
-.like-btn{background:none;border:1px solid var(--border-gold);border-radius:20px;padding:0.25rem 0.75rem;cursor:pointer;font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--text-light);display:flex;align-items:center;gap:0.35rem;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.like-btn{background:none;border:1px solid var(--border-gold);border-radius:20px;padding:0.25rem 0.75rem;cursor:pointer;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.06em;color:var(--text-light);display:flex;align-items:center;gap:0.35rem;transition:all 0.2s}
 .like-btn:hover{border-color:var(--gold);color:var(--gold-dark);background:var(--gold-pale)}
 .like-btn.liked{border-color:var(--gold);color:var(--gold-dark);background:var(--gold-pale)}
 .like-btn .heart{font-size:0.85rem;transition:transform 0.2s}
@@ -360,11 +359,11 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .post-view.pinned-open .poem-divider-line{opacity:0.4}
 /* ── POST VIEW ── */
 .post-view{display:none}.post-view.active{display:block}
-.post-back{background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--green-mid);cursor:pointer;padding:0;margin-bottom:1.25rem;display:flex;align-items:center;gap:0.4rem}
+.post-back{background:none;border:none;font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.1em;color:var(--green-mid);cursor:pointer;padding:0;margin-bottom:1.25rem;display:flex;align-items:center;gap:0.4rem}
 .post-back:hover{color:var(--gold-dark)}
 .post-title{font-family:'Cinzel',serif;font-size:1.7rem;color:var(--green-deep);font-weight:700;line-height:1.3;margin-bottom:0.4rem}.scheduled-draft{opacity:0.75;border:1.5px dashed var(--border-gold)!important}
 .post-meta{font-size:0.82rem;color:var(--text-light);font-style:italic;margin-bottom:0.5rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap}
-.post-category-badge{background:var(--green-pale);color:var(--green-mid);font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;padding:2px 8px;border-radius:2px;font-style:normal}
+.post-category-badge{background:var(--green-pale);color:var(--green-mid);font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.12em;padding:2px 8px;border-radius:2px;font-style:normal}
 .post-category-badge.badge-ahlul-bayt{background:#5a0a0a;color:#ffd0d0;border:1px solid #c03030;text-shadow:0 0 6px rgba(255,100,100,0.5);box-shadow:0 0 10px rgba(180,30,30,0.6),inset 0 0 6px rgba(120,0,0,0.35);animation:ahlul-glow 2.8s ease-in-out infinite alternate}
 @keyframes ahlul-glow{from{box-shadow:0 0 8px rgba(180,30,30,0.5),inset 0 0 4px rgba(120,0,0,0.3);border-color:#a02020;background:#5a0a0a}to{box-shadow:0 0 18px rgba(220,50,50,0.85),inset 0 0 8px rgba(160,0,0,0.4);border-color:#e03030;background:#6e0e0e;color:#ffe0e0}}
 .post-divider{border:none;border-top:1px solid var(--border-gold);margin:1rem 0 1.5rem}
@@ -380,11 +379,11 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .file-attachment{display:flex;align-items:center;gap:0.6rem;padding:0.5rem 0.75rem;background:#fff;border:1px solid var(--border-gold);border-radius:2px;margin-bottom:0.5rem;text-decoration:none;color:var(--text-mid);font-size:0.9rem;transition:background 0.15s}
 .file-attachment:hover{background:var(--gold-pale)}
 .file-icon{font-size:1.1rem;color:var(--gold-dark)}
-.file-name{flex:1;font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--green-mid)}
+.file-name{flex:1;font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.05em;color:var(--green-mid)}
 .file-size{font-size:0.75rem;color:var(--text-light);font-style:italic}
 .post-edit-bar{margin-top:1.75rem;padding-top:1rem;border-top:1px solid var(--border-gold);display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center}
 .post-like-section{margin-top:1rem;padding-top:0.75rem;border-top:1px solid var(--border-gold);display:flex;align-items:center;gap:0.75rem}
-.post-like-btn{background:var(--gold-pale);border:1px solid var(--border-gold);border-radius:24px;padding:0.4rem 1.2rem;cursor:pointer;font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--gold-dark);display:flex;align-items:center;gap:0.45rem;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.post-like-btn{background:var(--gold-pale);border:1px solid var(--border-gold);border-radius:24px;padding:0.4rem 1.2rem;cursor:pointer;font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.08em;color:var(--gold-dark);display:flex;align-items:center;gap:0.45rem;transition:all 0.2s}
 .post-like-btn:hover{background:var(--gold);color:var(--green-deep)}
 .post-like-btn.liked{background:var(--gold);color:var(--green-deep)}
 .post-like-count{font-size:0.82rem;color:var(--text-light);font-style:italic}
@@ -500,64 +499,64 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 /* Pinned badge inside the post */
 .pinned-post-top-badge{
   display:inline-flex;align-items:center;gap:0.4rem;
-  font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;
+  font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.2em;
   color:var(--gold);background:rgba(201,168,76,0.12);
   border:1px solid rgba(201,168,76,0.35);border-radius:2px;
-  padding:3px 10px;margin-bottom:1.1rem;
+  padding:3px 10px;margin-bottom:1.1rem;text-transform:uppercase;
   position:relative;z-index:1;
 }
 .pinned-post-top-badge::before{content:'📌';font-size:0.65rem}
 
 /* ── COMMENTS SECTION ── */
 .comments-section{margin-top:2rem;padding-top:1.25rem;border-top:2px solid var(--border-gold)}
-.comments-title{font-family:'EB Garamond',Georgia,serif;font-size:1.14rem;letter-spacing:0.04em;color:var(--green-deep);margin-bottom:1rem;display:flex;align-items:center;gap:0.5rem}
-.comments-title::before{content:'◆';color:var(--gold);font-size:0.66rem}
+.comments-title{font-family:'Cinzel',serif;font-size:0.88rem;letter-spacing:0.1em;color:var(--green-deep);margin-bottom:1rem;display:flex;align-items:center;gap:0.5rem}
+.comments-title::before{content:'◆';color:var(--gold);font-size:0.55rem}
 .comment-form{background:var(--gold-pale);border:1px solid var(--border-gold);border-radius:2px;padding:1rem;margin-bottom:1.25rem}
-.comment-form-title{font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.6rem}
+.comment-form-title{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.09em;color:var(--green-mid);margin-bottom:0.6rem}
 .comment-input-row{display:flex;gap:0.5rem;margin-bottom:0.5rem}
 .comment-name-input,.comment-text-input,.comment-reply-input{width:100%;padding:0.45rem 0.7rem;border:1px solid var(--border-gold);border-radius:2px;font-family:'EB Garamond',serif;font-size:0.95rem;color:var(--text-dark);background:var(--card-bg);outline:none;transition:border-color 0.2s}
 .comment-name-input{max-width:220px;flex-shrink:0}
 .comment-name-input:focus,.comment-text-input:focus,.comment-reply-input:focus{border-color:var(--gold)}
 .comment-text-input{resize:vertical;min-height:70px;display:block;width:100%;margin-bottom:0.5rem}
 .comment-submit-row{display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap}
-.post-share-btn{background:none;border:1px solid var(--border-gold);border-radius:20px;font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--text-light);padding:0.35rem 1rem;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out);margin-left:0.5rem}
+.post-share-btn{background:none;border:1px solid var(--border-gold);border-radius:20px;font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.08em;color:var(--text-light);padding:0.35rem 1rem;cursor:pointer;transition:all 0.2s;margin-left:0.5rem}
 .post-share-btn:hover{border-color:var(--gold);color:var(--gold-dark);background:var(--gold-pale)}
 .post-share-btn.copied{border-color:var(--green-mid);color:var(--green-mid);background:var(--green-pale)}
-.comments-disabled-notice{font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--text-light);font-style:italic;text-align:center;padding:1rem;background:var(--gold-pale);border:1px solid var(--border-gold);border-radius:2px;margin-bottom:1rem}
+.comments-disabled-notice{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.07em;color:var(--text-light);font-style:italic;text-align:center;padding:1rem;background:var(--gold-pale);border:1px solid var(--border-gold);border-radius:2px;margin-bottom:1rem}
 .comment-list{display:flex;flex-direction:column;gap:0.85rem}
 .comment-item{background:var(--card-bg);border:1px solid var(--border-gold);border-radius:2px;padding:0.85rem 1rem}
 .comment-item.banned-comment{opacity:0.4;pointer-events:none;position:relative}
 .comment-header{display:flex;align-items:center;gap:0.6rem;margin-bottom:0.35rem;flex-wrap:wrap}
-.comment-author{font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--green-deep);font-weight:500}
+.comment-author{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.08em;color:var(--green-deep);font-weight:600}
 .comment-date{font-size:0.75rem;color:var(--text-light);font-style:italic}
 .comment-body{font-size:0.95rem;color:var(--text-dark);line-height:1.65;margin-bottom:0.5rem;word-break:break-word}
 .comment-actions{display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap}
-.comment-reply-btn,.comment-like-btn{background:none;border:1px solid var(--border-gold);border-radius:12px;padding:0.2rem 0.65rem;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--text-light);cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.comment-reply-btn,.comment-like-btn{background:none;border:1px solid var(--border-gold);border-radius:12px;padding:0.2rem 0.65rem;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.06em;color:var(--text-light);cursor:pointer;transition:all 0.15s}
 .comment-reply-btn:hover,.comment-like-btn:hover{border-color:var(--gold);color:var(--gold-dark)}
 .comment-like-btn.liked{border-color:var(--gold);color:#c0392b;background:var(--gold-pale)}
 .comment-admin-actions{margin-left:auto;display:flex;gap:0.4rem}
-.comment-ban-btn,.comment-del-btn{background:none;border:1px solid rgba(139,26,26,0.3);border-radius:12px;padding:0.2rem 0.65rem;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:#8B1A1A;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.comment-ban-btn,.comment-del-btn{background:none;border:1px solid rgba(139,26,26,0.3);border-radius:12px;padding:0.2rem 0.65rem;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.05em;color:#8B1A1A;cursor:pointer;transition:all 0.15s}
 .comment-ban-btn:hover,.comment-del-btn:hover{background:rgba(139,26,26,0.08)}
 .reply-form{margin-top:0.65rem;padding-top:0.65rem;border-top:1px dashed var(--border-gold);display:none}
 .reply-form.open{display:block}
 .reply-list{margin-top:0.65rem;display:flex;flex-direction:column;gap:0.5rem;padding-left:1rem;border-left:2px solid var(--border-gold)}
 .reply-item{background:rgba(245,237,208,0.15);border-radius:2px;padding:0.6rem 0.75rem}
-.reply-author{font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid);font-weight:500}
+.reply-author{font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.06em;color:var(--green-mid);font-weight:600}
 .reply-date{font-size:0.72rem;color:var(--text-light);font-style:italic;margin-left:0.5rem}
 .reply-body{font-size:0.9rem;color:var(--text-dark);line-height:1.6;margin-top:0.2rem;word-break:break-word}
 .reply-admin-actions{margin-top:0.3rem;display:flex;gap:0.4rem}
 .admin-comment-controls{margin-bottom:1rem;display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;padding:0.6rem 0.85rem;background:rgba(201,168,76,0.07);border:1px solid var(--border-gold);border-radius:2px}
-.admin-comment-controls-label{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold-dark)}
-.toggle-switch{position:relative;display:inline-flex;align-items:center;gap:0.45rem;cursor:pointer;font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--text-mid)}
+.admin-comment-controls-label{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.1em;color:var(--gold-dark)}
+.toggle-switch{position:relative;display:inline-flex;align-items:center;gap:0.45rem;cursor:pointer;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.07em;color:var(--text-mid)}
 .toggle-switch input{position:absolute;opacity:0;width:0;height:0}
 .toggle-track{width:34px;height:18px;background:rgba(0,0,0,0.15);border-radius:9px;transition:background 0.2s;flex-shrink:0;position:relative}
 .toggle-track::after{content:'';position:absolute;top:2px;left:2px;width:14px;height:14px;background:#fff;border-radius:50%;transition:transform 0.2s;box-shadow:0 1px 3px rgba(0,0,0,0.2)}
 .toggle-switch input:checked+.toggle-track{background:var(--gold)}
 .toggle-switch input:checked+.toggle-track::after{transform:translateX(16px)}
-.banned-badge{background:rgba(139,26,26,0.12);color:#8B1A1A;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;padding:1px 6px;border-radius:3px;border:1px solid rgba(139,26,26,0.2)}
+.banned-badge{background:rgba(139,26,26,0.12);color:#8B1A1A;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.06em;padding:1px 6px;border-radius:3px;border:1px solid rgba(139,26,26,0.2)}
 
 /* ── OWNER / ADMIN COMMENT BADGES ── */
-.role-badge{display:inline-flex;align-items:center;gap:3px;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;padding:2px 7px;border-radius:3px;font-weight:500;vertical-align:middle;margin-left:3px}
+.role-badge{display:inline-flex;align-items:center;gap:3px;font-family:'Cinzel',serif;font-size:0.56rem;letter-spacing:0.1em;padding:2px 7px;border-radius:3px;font-weight:600;vertical-align:middle;margin-left:3px}
 .role-badge-owner{background:linear-gradient(135deg,rgba(201,168,76,0.25),rgba(232,201,122,0.18));color:var(--gold-dark);border:1px solid rgba(201,168,76,0.55);text-shadow:0 0 8px rgba(201,168,76,0.4)}
 .role-badge-admin{background:rgba(13,59,31,0.12);color:var(--green-mid);border:1px solid rgba(46,125,74,0.4)}
 .comment-item.is-owner{border-left-color:var(--gold);background:linear-gradient(to right,rgba(201,168,76,0.04),transparent 40%)}
@@ -569,29 +568,29 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .viewer-notif-bell{position:fixed;bottom:6.5rem;right:1.5rem;background:var(--green-deep);color:var(--gold);border:2px solid var(--gold);border-radius:50%;width:44px;height:44px;display:none;align-items:center;justify-content:center;font-size:1rem;cursor:pointer;z-index:99;box-shadow:0 3px 12px rgba(0,0,0,0.3);transition:transform 0.15s}
 .viewer-notif-bell.show{display:flex}
 .viewer-notif-bell:hover{transform:scale(1.1)}
-.viewer-notif-badge{position:absolute;top:-5px;right:-5px;background:#c0392b;color:#fff;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;font-weight:500;min-width:18px;height:18px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 3px;border:2px solid var(--cream);line-height:1}
+.viewer-notif-badge{position:absolute;top:-5px;right:-5px;background:#c0392b;color:#fff;font-family:'Cinzel',serif;font-size:0.58rem;font-weight:700;min-width:18px;height:18px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 3px;border:2px solid var(--cream);line-height:1}
 .viewer-notif-panel{position:fixed;bottom:12rem;right:1.5rem;background:var(--green-deep);border:1px solid var(--gold);border-radius:4px;padding:0;z-index:200;width:300px;display:none;box-shadow:0 4px 20px rgba(0,0,0,0.5);max-height:400px;flex-direction:column;overflow:hidden}
 .viewer-notif-panel.show{display:flex}
-.viewer-notif-panel-header{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold);padding:0.65rem 0.85rem 0.5rem;border-bottom:1px solid rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
-.viewer-notif-clear{background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);cursor:pointer;opacity:0.65;padding:0}
+.viewer-notif-panel-header{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.12em;color:var(--gold);padding:0.65rem 0.85rem 0.5rem;border-bottom:1px solid rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.viewer-notif-clear{background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);cursor:pointer;opacity:0.65;padding:0}
 .viewer-notif-clear:hover{opacity:1}
 .viewer-notif-list{overflow-y:auto;flex:1}
 .viewer-notif-item{padding:0.6rem 0.85rem;border-bottom:1px solid rgba(201,168,76,0.12);cursor:pointer;transition:background 0.15s}
 .viewer-notif-item:hover{background:rgba(201,168,76,0.1)}
 .viewer-notif-item.unread{background:rgba(201,168,76,0.07)}
-.viewer-notif-item-title{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold);margin-bottom:2px}
+.viewer-notif-item-title{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.06em;color:var(--gold);margin-bottom:2px}
 .viewer-notif-item-body{font-size:0.78rem;color:var(--gold-light);opacity:0.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .viewer-notif-item-meta{font-size:0.68rem;color:var(--gold-light);opacity:0.5;font-style:italic;margin-top:2px}
 .viewer-notif-empty{padding:1.25rem;text-align:center;font-style:italic;font-size:0.82rem;color:var(--gold-light);opacity:0.5}
 .viewer-notif-name-prompt{padding:0.75rem 0.85rem;border-bottom:1px solid rgba(201,168,76,0.2);display:flex;gap:0.5rem;align-items:center}
-.viewer-notif-name-input{flex:1;padding:0.3rem 0.5rem;background:rgba(255,255,255,0.08);border:1px solid rgba(201,168,76,0.3);border-radius:2px;color:var(--gold-light);font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;outline:none}
+.viewer-notif-name-input{flex:1;padding:0.3rem 0.5rem;background:rgba(255,255,255,0.08);border:1px solid rgba(201,168,76,0.3);border-radius:2px;color:var(--gold-light);font-family:'Cinzel',serif;font-size:0.62rem;outline:none}
 .viewer-notif-name-input:focus{border-color:var(--gold)}
-.viewer-notif-name-save{background:var(--gold);color:var(--green-deep);border:none;border-radius:2px;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;padding:0.3rem 0.6rem;cursor:pointer;font-weight:500}
+.viewer-notif-name-save{background:var(--gold);color:var(--green-deep);border:none;border-radius:2px;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.06em;padding:0.3rem 0.6rem;cursor:pointer;font-weight:600}
 .comment-no-comments{font-style:italic;font-size:0.88rem;color:var(--text-light);text-align:center;padding:0.75rem 0}
 /* ── WRITE VIEW ── */
 .write-view{display:none}.write-view.active{display:block}
 .form-group{margin-bottom:1.15rem}
-.form-label{display:block;font-family:'EB Garamond',Georgia,serif;font-size:0.91rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.35rem}
+.form-label{display:block;font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.12em;color:var(--green-mid);margin-bottom:0.35rem}
 .form-input,.form-textarea{width:100%;padding:0.6rem 0.8rem;border:1px solid var(--border-gold);border-radius:2px;font-family:'EB Garamond',serif;font-size:1rem;color:var(--text-dark);background:var(--card-bg);outline:none;transition:border-color 0.2s}
 .form-input:focus,.form-textarea:focus{border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,168,76,0.15)}
 .form-textarea{min-height:320px;resize:vertical;line-height:1.8}
@@ -599,7 +598,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .category-input-row{display:flex;gap:0.5rem}
 .category-input-row .form-input{flex:1}
 .category-pills{display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.5rem}
-.cat-pill{background:var(--green-pale);color:var(--green-mid);font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;padding:3px 8px 3px 10px;border-radius:2px;display:flex;align-items:center;gap:0.4rem}
+.cat-pill{background:var(--green-pale);color:var(--green-mid);font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.08em;padding:3px 8px 3px 10px;border-radius:2px;display:flex;align-items:center;gap:0.4rem}
 .cat-pill-remove{background:none;border:none;color:var(--green-light);cursor:pointer;font-size:0.85rem;line-height:1;padding:0}
 .cat-pill-remove:hover{color:#8B1A1A}
 .format-toolbar{display:flex;align-items:center;gap:0.35rem;padding:0.4rem 0.6rem;background:var(--gold-pale);border:1px solid var(--border-gold);border-bottom:none;border-radius:2px 2px 0 0}
@@ -607,7 +606,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .fmt-btn:hover{background:var(--gold);border-color:var(--gold-dark);color:var(--green-deep)}
 .fmt-btn:active{transform:scale(0.93)}
 .fmt-divider{width:1px;height:18px;background:var(--border-gold);margin:0 0.15rem;flex-shrink:0}
-.fmt-hint{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--text-light);opacity:0.75}
+.fmt-hint{font-family:'Cinzel',serif;font-size:0.57rem;letter-spacing:0.08em;color:var(--text-light);opacity:0.75}
 .format-toolbar+.form-textarea{border-top:none;border-radius:0 0 2px 2px}
 /* ── FORMATTED TEXT IN POSTS ── */
 .post-body b,.post-body strong{font-weight:700;color:inherit}
@@ -617,20 +616,20 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .upload-area:hover,.upload-area.dragover{border-color:var(--gold);background:var(--gold-pale)}
 .upload-area input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
 .upload-icon{font-size:1.75rem;margin-bottom:0.4rem;opacity:0.5}
-.upload-label{font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--text-light)}
+.upload-label{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.08em;color:var(--text-light)}
 .upload-hint{font-size:0.78rem;font-style:italic;color:var(--text-light);margin-top:0.25rem}
 .attachment-previews{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem}
 .att-preview{position:relative;border:1px solid var(--border-gold);border-radius:2px;overflow:hidden;background:#fff}
 .att-preview img{width:90px;height:70px;object-fit:cover;display:block}
 .att-preview.file-prev{display:flex;align-items:center;gap:0.4rem;padding:0.4rem 0.6rem;min-width:120px}
-.att-preview.file-prev span{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--green-mid);max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.att-preview.file-prev span{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.05em;color:var(--green-mid);max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .att-remove{position:absolute;top:2px;right:2px;background:rgba(139,26,26,0.85);color:#fff;border:none;border-radius:50%;width:18px;height:18px;font-size:0.7rem;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1}
 .att-preview.file-prev .att-remove{position:static;flex-shrink:0;background:rgba(139,26,26,0.7)}
 
 /* ── SIDEBAR ── */
 .sidebar{padding-top:2rem}
 .sidebar-box{background:var(--card-bg);border:1px solid var(--border-gold);border-top:3px solid var(--gold);border-radius:2px;margin-bottom:1.25rem;overflow:hidden}
-.sidebar-title{font-family:'EB Garamond',Georgia,serif;font-size:0.91rem;letter-spacing:0.04em;color:var(--green-deep);padding:0.6rem 1rem;background:var(--gold-pale);border-bottom:1px solid var(--border-gold)}
+.sidebar-title{font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.14em;color:var(--green-deep);padding:0.6rem 1rem;background:var(--gold-pale);border-bottom:1px solid var(--border-gold)}
 .sidebar-content{padding:0.75rem 1rem}
 .sidebar-cats{list-style:none}
 .sidebar-cats li{padding:0.3rem 0;border-bottom:1px solid rgba(201,168,76,0.15);font-size:0.9rem}
@@ -638,7 +637,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .sidebar-cats button{background:none;border:none;color:var(--text-mid);cursor:pointer;font-family:'EB Garamond',serif;font-size:0.92rem;text-align:left;padding:0;display:flex;align-items:center;gap:0.4rem;width:100%}
 .sidebar-cats button:hover{color:var(--gold-dark)}
 .sidebar-cats button::before{content:'❧';color:var(--gold);font-size:0.7rem}
-.cat-count{margin-left:auto;background:var(--green-pale);color:var(--green-mid);font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;padding:1px 6px;border-radius:10px}
+.cat-count{margin-left:auto;background:var(--green-pale);color:var(--green-mid);font-family:'Cinzel',serif;font-size:0.6rem;padding:1px 6px;border-radius:10px}
 .sidebar-search{padding:0.75rem}
 .sidebar-search input{width:100%;padding:0.45rem 0.75rem;border:1px solid var(--border-gold);border-radius:2px;font-family:'EB Garamond',serif;font-size:0.95rem;outline:none;background:var(--card-bg);color:var(--text-dark)}
 .sidebar-search input:focus{border-color:var(--gold)}
@@ -653,13 +652,13 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .main-search-icon{position:absolute;left:0.85rem;top:50%;transform:translateY(-50%);color:var(--gold-dark);font-size:1rem;pointer-events:none}
 .main-search-clear{position:absolute;right:0.75rem;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text-light);font-size:1.1rem;cursor:pointer;display:none;padding:0;line-height:1}
 .main-search-clear.show{display:block}
-.search-results-label{font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--text-light);margin-bottom:1rem;display:none}
+.search-results-label{font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--text-light);margin-bottom:1rem;display:none}
 .search-results-label.show{display:block}
 .filter-bar{display:flex;align-items:center;gap:0.5rem;margin-bottom:1.25rem;flex-wrap:wrap}
-.filter-label{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;color:var(--text-light);letter-spacing:0.04em}
-.filter-tag{background:none;border:1px solid var(--border-gold);border-radius:2px;font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--text-light);padding:3px 10px;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.filter-label{font-family:'Cinzel',serif;font-size:0.65rem;color:var(--text-light);letter-spacing:0.08em}
+.filter-tag{background:none;border:1px solid var(--border-gold);border-radius:2px;font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.08em;color:var(--text-light);padding:3px 10px;cursor:pointer;transition:all 0.15s}
 .filter-tag:hover,.filter-tag.active{background:var(--green-deep);color:var(--gold-light);border-color:var(--green-deep)}
-.filter-reorder-btn{background:none;border:1px solid rgba(201,168,76,0.25);border-radius:2px;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.6;padding:3px 8px;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out);margin-left:auto;flex-shrink:0}
+.filter-reorder-btn{background:none;border:1px solid rgba(201,168,76,0.25);border-radius:2px;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold);opacity:0.6;padding:3px 8px;cursor:pointer;transition:all 0.15s;margin-left:auto;flex-shrink:0}
 .filter-reorder-btn:hover{opacity:1;background:rgba(201,168,76,0.1)}
 .filter-reorder-btn.active{opacity:1;background:rgba(201,168,76,0.15);border-color:var(--gold)}
 .filter-bar.reorder-mode .filter-tag:not(.filter-all-btn){cursor:grab;border-style:dashed;border-color:var(--gold);opacity:0.85}
@@ -669,7 +668,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 
 /* ── SECTION PAGES ── */
 .section-view{display:none}.section-view.active{display:block}
-.section-back{background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--green-mid);cursor:pointer;padding:0;margin-bottom:1.25rem;display:flex;align-items:center;gap:0.4rem}
+.section-back{background:none;border:none;font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.1em;color:var(--green-mid);cursor:pointer;padding:0;margin-bottom:1.25rem;display:flex;align-items:center;gap:0.4rem}
 .section-back:hover{color:var(--gold-dark)}
 
 /* ── SALAWAT SECTION ── */
@@ -677,7 +676,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .salawat-card{background:var(--card-bg);border:1px solid var(--card-border);border-top:3px solid var(--gold);border-radius:2px;padding:1rem;display:flex;flex-direction:column;align-items:center;text-align:center;gap:0.4rem;text-decoration:none;color:inherit;transition:box-shadow 0.2s,border-top-color 0.2s}
 .salawat-card:hover{box-shadow:0 3px 14px rgba(13,59,31,0.12);border-top-color:var(--green-mid)}
 .salawat-icon{font-size:1.6rem;opacity:0.6}
-.salawat-name{font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;color:var(--card-title);font-weight:500}
+.salawat-name{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.08em;color:var(--card-title);font-weight:600}
 .salawat-sub{font-size:0.78rem;color:var(--text-light);font-style:italic}
 
 /* ── PDFs SECTION ── */
@@ -686,9 +685,9 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .pdf-item:hover{background:var(--gold-pale)}
 .pdf-icon{font-size:1.3rem;color:var(--gold-dark);flex-shrink:0}
 .pdf-info{flex:1}
-.pdf-name{font-family:'EB Garamond',Georgia,serif;font-size:0.98rem;letter-spacing:0.04em;color:var(--card-title)}
+.pdf-name{font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.06em;color:var(--card-title)}
 .pdf-meta{font-size:0.75rem;color:var(--text-light);font-style:italic;margin-top:2px}
-.pdf-badge{background:var(--green-pale);color:var(--green-mid);font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;padding:2px 7px;border-radius:10px;flex-shrink:0}
+.pdf-badge{background:var(--green-pale);color:var(--green-mid);font-family:'Cinzel',serif;font-size:0.55rem;letter-spacing:0.1em;padding:2px 7px;border-radius:10px;flex-shrink:0}
 
 /* ── PRAYER TIMES FULL PAGE ── */
 .prayer-full-header{background:var(--green-deep);border-radius:2px;padding:1.25rem 1.5rem;margin-bottom:1.25rem;text-align:center;border:1px solid var(--border-gold)}
@@ -699,16 +698,16 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .prayer-today-card{background:var(--card-bg);border:1px solid var(--border-gold);border-radius:2px;padding:0.75rem 0.5rem;text-align:center;position:relative;overflow:hidden;transition:border-color 0.2s}
 .prayer-today-card.is-current{border-color:var(--gold);background:var(--gold-pale)}
 .prayer-today-card.is-current::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold)}
-.prayer-today-name{font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--green-mid);}
+.prayer-today-name{font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.12em;color:var(--green-mid);text-transform:uppercase}
 .prayer-today-start{font-family:'Cinzel',serif;font-size:1.1rem;color:var(--green-deep);font-weight:600;margin-top:3px}
 .prayer-today-jamat{font-size:0.72rem;color:var(--text-light);font-style:italic;margin-top:1px}
 .prayer-today-jamat span{color:var(--gold-dark)}
-.prayer-now-label{position:absolute;bottom:4px;left:0;right:0;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-dark);text-align:center}
+.prayer-now-label{position:absolute;bottom:4px;left:0;right:0;font-family:'Cinzel',serif;font-size:0.5rem;letter-spacing:0.1em;color:var(--gold-dark);text-align:center}
 
-.timetable-month-label{font-family:'EB Garamond',Georgia,serif;font-size:0.98rem;letter-spacing:0.04em;color:var(--green-deep);margin-bottom:0.6rem}
+.timetable-month-label{font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.12em;color:var(--green-deep);margin-bottom:0.6rem}
 .prayer-table-wrap{overflow-x:auto;border:1px solid var(--border-gold);border-radius:2px}
 .prayer-table{width:100%;border-collapse:collapse;font-size:0.78rem;min-width:520px}
-.prayer-table th{background:var(--green-deep);color:var(--gold-light);font-family:'Cinzel',serif;font-size:0.66rem;letter-spacing:0.1em;padding:0.5rem 0.4rem;text-align:center;white-space:nowrap}
+.prayer-table th{background:var(--green-deep);color:var(--gold-light);font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.1em;padding:0.5rem 0.4rem;text-align:center;white-space:nowrap}
 .prayer-table td{padding:0.4rem 0.4rem;text-align:center;border-bottom:1px solid rgba(201,168,76,0.1);color:var(--text-mid);font-size:0.8rem}
 .prayer-table tr:last-child td{border-bottom:none}
 .prayer-table tr.today-row td{background:var(--gold-pale);color:var(--green-deep);font-weight:500}
@@ -721,33 +720,33 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .theme-btn:hover{transform:scale(1.1)}
 .theme-panel{position:fixed;bottom:7rem;right:1.5rem;background:var(--green-deep);border:1px solid var(--gold);border-radius:4px;padding:1rem;z-index:200;width:200px;display:none;box-shadow:0 4px 20px rgba(0,0,0,0.4)}
 .theme-panel.show{display:block}
-.theme-panel-title{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold);margin-bottom:0.65rem;opacity:0.85}
+.theme-panel-title{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.12em;color:var(--gold);margin-bottom:0.65rem;opacity:0.85}
 .theme-option{display:flex;align-items:center;gap:0.6rem;padding:0.35rem 0;cursor:pointer;border:none;background:none;width:100%;text-align:left}
 .theme-option:hover .theme-swatch{transform:scale(1.15)}
 .theme-swatch{width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,0.3);flex-shrink:0;transition:transform 0.15s}
 .theme-swatch.active{border-color:var(--gold)}
-.theme-name{font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--gold-light)}
+.theme-name{font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.06em;color:var(--gold-light)}
 .theme-panel-section{margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid rgba(201,168,76,0.2)}
-.theme-panel-section-title{font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.65;margin-bottom:0.4rem}
+.theme-panel-section-title{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.12em;color:var(--gold);opacity:0.65;margin-bottom:0.4rem}
 .card-colour-row{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.35rem}
-.card-colour-label{font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;color:var(--gold-light);flex:1}
+.card-colour-label{font-family:'Cinzel',serif;font-size:0.62rem;color:var(--gold-light);flex:1}
 .card-colour-input{width:32px;height:22px;border:1px solid rgba(201,168,76,0.3);border-radius:2px;cursor:pointer;background:none;padding:0}
 
 /* ── OWNER NOTIFICATION BELL ── */
 .owner-notif-bell{position:fixed;bottom:11.5rem;right:1.5rem;background:var(--green-deep);color:var(--gold);border:2px solid var(--gold);border-radius:50%;width:44px;height:44px;display:none;align-items:center;justify-content:center;font-size:1.1rem;cursor:pointer;z-index:101;box-shadow:0 3px 12px rgba(0,0,0,0.3);transition:transform 0.15s}
 .owner-notif-bell.show{display:flex}
 .owner-notif-bell:hover{transform:scale(1.1)}
-.owner-notif-badge{position:absolute;top:-5px;right:-5px;background:#c0392b;color:#fff;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;font-weight:500;min-width:18px;height:18px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 3px;border:2px solid var(--cream);line-height:1}
+.owner-notif-badge{position:absolute;top:-5px;right:-5px;background:#c0392b;color:#fff;font-family:'Cinzel',serif;font-size:0.58rem;font-weight:700;min-width:18px;height:18px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 3px;border:2px solid var(--cream);line-height:1}
 .owner-notif-panel{position:fixed;bottom:17rem;right:1.5rem;background:var(--green-deep);border:1px solid var(--gold);border-radius:4px;padding:0;z-index:200;width:300px;display:none;box-shadow:0 4px 20px rgba(0,0,0,0.5);max-height:400px;flex-direction:column;overflow:hidden}
 .owner-notif-panel.show{display:flex}
-.owner-notif-panel-header{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold);padding:0.65rem 0.85rem 0.5rem;border-bottom:1px solid rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
-.owner-notif-clear{background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);cursor:pointer;opacity:0.65;padding:0}
+.owner-notif-panel-header{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.12em;color:var(--gold);padding:0.65rem 0.85rem 0.5rem;border-bottom:1px solid rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.owner-notif-clear{background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);cursor:pointer;opacity:0.65;padding:0}
 .owner-notif-clear:hover{opacity:1}
 .owner-notif-list{overflow-y:auto;flex:1}
 .owner-notif-item{padding:0.6rem 0.85rem;border-bottom:1px solid rgba(201,168,76,0.12);cursor:pointer;transition:background 0.15s}
 .owner-notif-item:hover{background:rgba(201,168,76,0.1)}
 .owner-notif-item.unread{background:rgba(201,168,76,0.07)}
-.owner-notif-item-title{font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold);margin-bottom:2px;display:flex;align-items:center;gap:0.4rem}
+.owner-notif-item-title{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.06em;color:var(--gold);margin-bottom:2px;display:flex;align-items:center;gap:0.4rem}
 .owner-notif-item-title::before{content:'💬';font-size:0.7rem}
 .owner-notif-item-body{font-size:0.78rem;color:var(--gold-light);opacity:0.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .owner-notif-item-meta{font-size:0.68rem;color:var(--gold-light);opacity:0.5;font-style:italic;margin-top:2px}
@@ -769,18 +768,18 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .modal-input:focus{border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,168,76,0.15)}
 .modal-error{color:#8B1A1A;font-size:0.82rem;font-style:italic;margin-bottom:0.75rem;display:none}
 .modal-error.show{display:block}
-.admin-badge-bar{background:rgba(201,168,76,0.12);border-bottom:1px solid var(--border-gold);text-align:center;padding:0.4rem 1rem;font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold-dark);display:none;align-items:center;justify-content:center;gap:1.25rem;flex-wrap:wrap}
+.admin-badge-bar{background:rgba(201,168,76,0.12);border-bottom:1px solid var(--border-gold);text-align:center;padding:0.4rem 1rem;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.1em;color:var(--gold-dark);display:none;align-items:center;justify-content:center;gap:1.25rem;flex-wrap:wrap}
 .admin-badge-bar.show{display:flex}
 .lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.88);z-index:600;align-items:center;justify-content:center;cursor:zoom-out}
 .lightbox.show{display:flex}
 .lightbox img{max-width:92vw;max-height:90vh;object-fit:contain;border:2px solid var(--border-gold)}
 .lightbox-close{position:fixed;top:1rem;right:1.25rem;background:none;border:none;color:var(--gold-light);font-size:1.75rem;cursor:pointer;font-family:'Cinzel',serif}
-.notif{position:fixed;top:1rem;right:1rem;background:var(--green-deep);color:var(--gold-light);font-family:'EB Garamond',Georgia,serif;font-size:0.94rem;letter-spacing:0.04em;padding:0.65rem 1.25rem;border:1px solid var(--gold);border-radius:2px;z-index:999;opacity:0;transform:translateY(-8px);transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out);pointer-events:none}
+.notif{position:fixed;top:1rem;right:1rem;background:var(--green-deep);color:var(--gold-light);font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.08em;padding:0.65rem 1.25rem;border:1px solid var(--gold);border-radius:2px;z-index:999;opacity:0;transform:translateY(-8px);transition:all 0.3s;pointer-events:none}
 .notif.show{opacity:1;transform:translateY(0)}
 .write-fab{position:fixed;bottom:6.5rem;right:1.5rem;background:var(--green-deep);color:var(--gold);border:2px solid var(--gold);border-radius:50%;width:52px;height:52px;display:none;align-items:center;justify-content:center;font-size:1.3rem;cursor:pointer;z-index:100;box-shadow:0 3px 16px rgba(0,0,0,0.3);transition:background 0.2s,transform 0.15s}
 .write-fab.show{display:flex}
 .write-fab:hover{background:var(--green-mid);transform:scale(1.06)}
-.btn{font-family:'EB Garamond',Georgia,serif;font-size:0.91rem;letter-spacing:0.04em;padding:0.5rem 1.1rem;cursor:pointer;border-radius:2px;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out),opacity .2s var(--ease-out),box-shadow .2s var(--ease-out),transform .2s var(--ease-out)}
+.btn{font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.1em;padding:0.5rem 1.1rem;cursor:pointer;border-radius:2px;transition:all 0.2s}
 .btn-gold{background:var(--gold);color:var(--green-deep);border:1px solid var(--gold-dark);font-weight:600}
 .btn-gold:hover{background:var(--gold-light)}
 .btn-outline{background:none;color:var(--green-mid);border:1px solid var(--green-mid)}
@@ -789,89 +788,7 @@ body.theme-ocean .prayer-bar{background:rgba(10,58,90,0.96)}
 .btn-danger:hover{background:#FFF0F0}
 footer{background:var(--green-deep);border-top:2px solid var(--gold);text-align:center;padding:1.75rem;transition:background 0.3s}
 footer .footer-arabic{font-family:'Amiri',serif;color:var(--gold-light);font-size:1.1rem;margin-bottom:0.4rem;opacity:0.9}
-footer .footer-name{font-family:'EB Garamond',Georgia,serif;font-size:0.91rem;letter-spacing:0.04em;color:var(--gold);opacity:0.7}
-</style>
-
-<style id="design-polish">
-/* ── Design polish: motion, focus, type ── */
-:root{--ease-out:cubic-bezier(.23,1,.32,1)}
-body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-.site-title,.post-title,.blog-card-title,.page-title,.pinned-card-title{text-wrap:balance}
-.blog-card-excerpt,.post-body{text-wrap:pretty}
-.post-body.fancy-prose{max-width:68ch}
-
-/* Side menu: animate transform (GPU) instead of left (layout) */
-.side-menu{left:0!important;transform:translateX(-105%);transition:transform .32s var(--ease-out)}
-.side-menu.open{transform:none}
-.side-menu-overlay{transition:opacity .25s var(--ease-out)}
-
-/* Modals scale from 0.96, never from nothing */
-@keyframes modalIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
-@keyframes overlayIn{from{opacity:0}to{opacity:1}}
-.modal-overlay.show{animation:overlayIn .18s var(--ease-out)}
-.modal-overlay.show .modal-box{animation:modalIn .22s var(--ease-out)}
-
-/* Press feedback */
-button:not(:disabled):active,.prayer-pill:active,.side-menu-item:active{transform:scale(.97);transition-duration:.1s}
-@media(hover:none){.pinned-card:hover{transform:none}}
-
-/* Visible keyboard focus */
-:where(a,button,[role="button"],[tabindex]):focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
-:where(input,textarea,select):focus-visible{outline:2px solid var(--gold);outline-offset:1px}
-
-/* Respect reduced motion */
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-}
-
-/* Cards: quiet hairline instead of heavy left bar */
-.blog-card{border-left:1px solid var(--card-border);border-top:2px solid var(--card-accent)}
-.blog-card:hover{border-left-color:var(--card-border);border-top-color:var(--green-mid)}
-/* Menu: text only, no emoji icons */
-.menu-icon{display:none}
-/* Contrast: lift faint gold text */
-.prayer-bar-label,.prayer-bar-more,.prayer-pill-name{opacity:.92}
-.side-menu-section-label,.side-menu-prayer-mini-title{opacity:.85}
-.pinned-card-meta{color:rgba(232,201,122,.82)}
-.pinned-card-category,.pinned-read-more{opacity:.95}
-/* Midnight theme: keep header, menu, footer and table dark (green-deep turns gold there) */
-body.theme-midnight .site-header,body.theme-midnight .side-menu,body.theme-midnight footer{background:#151826}
-body.theme-midnight .prayer-table th{background:#151826}
-/* Mobile: slimmer header, scroll hint on prayer bar */
-@media(max-width:720px){
-  .header-inner{padding:.4rem 1rem .9rem}
-  .bismillah{font-size:1.25rem;margin-bottom:.2rem}
-  .header-rule{margin-top:.6rem}
-  .prayer-bar-inner{-webkit-mask-image:linear-gradient(to right,#000 90%,transparent);mask-image:linear-gradient(to right,#000 90%,transparent)}
-}
-
-/* Typeset: Arabic must never be letter-spaced (breaks joining); Amiri fills Arabic glyphs inside Garamond text */
-body{font-family:'EB Garamond','Amiri',Georgia,serif}
-.poem-arabic,.poem-arabic-line,.arabic-quote,.bismillah,.side-menu-bismillah,[dir="rtl"],[lang="ar"],[lang="ur"]{letter-spacing:0!important;word-spacing:normal}
-.post-body{overflow-wrap:break-word}
-.blog-card-meta,.arabic-translation{font-size:.86rem}
-::selection{background:rgba(201,168,76,.35)}
-@media(max-width:720px){.post-title{font-size:1.4rem}.content{padding-top:1.25rem}.pinned-card-inner{padding:1.25rem 1.25rem 1rem}}
-
-/* Arrange: comfortable tap targets */
-.like-btn,.comment-reply-btn,.comment-like-btn{min-height:2.1rem}
-.filter-tag{padding:.3rem .8rem}
-@media(pointer:coarse){
-  .like-btn,.comment-reply-btn,.comment-like-btn,.filter-tag,.post-like-btn,.post-share-btn,.side-menu-item{min-height:44px}
-  .hamburger-btn{min-width:44px;min-height:44px;justify-content:center}
-}
-
-/* Distill: remove ornaments that carry no information (glows kept as requested) */
-.page-title::before,.pinned-badge::before,.blog-card-category::before{content:none}
-.page-title{gap:0}
-/* Arrange: less chrome above the posts */
-#notif-banner,#notif-ios-guide,#notif-banner-subscribed{padding-top:.35rem!important;padding-bottom:.35rem!important}
-#notif-banner-btn{font-size:.86rem!important;letter-spacing:.04em!important;padding:.3rem .9rem!important}
-@media(max-width:720px){
-  .header-ornament{display:none}
-  .header-top-bar{padding-top:.25rem}
-  .prayer-pill{padding:.35rem .7rem}
-}
+footer .footer-name{font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.15em;color:var(--gold);opacity:0.7}
 </style>
 </head>
 <body>
@@ -879,7 +796,7 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
 <div class="notif" id="notif"></div>
 <div class="admin-badge-bar" id="admin-bar" style="align-items:center;justify-content:center;gap:1.25rem;flex-wrap:wrap">
   <span id="admin-bar-text">🔑 Admin Mode Active — You can write, edit and delete posts</span>
-  <button onclick="openBannedPanel()" style="background:rgba(139,26,26,0.15);border:1px solid rgba(139,26,26,0.4);border-radius:2px;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:#8B1A1A;padding:0.25rem 0.65rem;cursor:pointer;white-space:nowrap;transition:background 0.15s" onmouseover="this.style.background='rgba(139,26,26,0.25)'" onmouseout="this.style.background='rgba(139,26,26,0.15)'">🚫 Banned Users</button>
+  <button onclick="openBannedPanel()" style="background:rgba(139,26,26,0.15);border:1px solid rgba(139,26,26,0.4);border-radius:2px;font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.08em;color:#8B1A1A;padding:0.25rem 0.65rem;cursor:pointer;white-space:nowrap;transition:background 0.15s" onmouseover="this.style.background='rgba(139,26,26,0.25)'" onmouseout="this.style.background='rgba(139,26,26,0.15)'">🚫 Banned Users</button>
   <span id="global-comments-wrap" style="display:none;align-items:center;gap:0.5rem;font-size:0.62rem">
     <label style="display:flex;align-items:center;gap:0.35rem;cursor:pointer;letter-spacing:0.06em">
       <input type="checkbox" id="global-comments-toggle" onchange="setCommentsGlobal(this.checked)" style="accent-color:var(--gold-dark);width:13px;height:13px">
@@ -955,7 +872,7 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
   <div class="header-inner">
     <span class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</span>
     <h1 class="site-title">Khaak al Na'layn Sharif ﷺ<span>Dust of the Blessed Sandal ﷺ</span></h1>
-    <div class="header-rule"><span style="color:var(--gold);font-size:0.66rem;opacity:0.7">◆</span></div>
+    <div class="header-rule"><span style="color:var(--gold);font-size:0.6rem;opacity:0.7">◆</span></div>
   </div>
 </header>
 
@@ -990,22 +907,22 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
 <!-- ── NOTIFICATION BANNER ── -->
 <!-- Normal push button (non-iOS or already installed as PWA) -->
 <div id="notif-banner" style="display:none;background:var(--green-deep);border-bottom:1px solid var(--border-gold);text-align:center;padding:0.55rem 1rem">
-  <button id="notif-banner-btn" onclick="subscribeToNotifications()" style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-deep);background:var(--gold);border:none;border-radius:3px;padding:0.45rem 1.1rem;cursor:pointer;transition:opacity 0.2s" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">🔔 Get Notified of New Posts</button>
+  <button id="notif-banner-btn" onclick="subscribeToNotifications()" style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.13em;color:var(--green-deep);background:var(--gold);border:none;border-radius:3px;padding:0.45rem 1.1rem;cursor:pointer;transition:opacity 0.2s" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">🔔 Get Notified of New Posts</button>
 </div>
 <!-- iOS Safari guide (compact button + expandable panel) -->
 <div id="notif-ios-guide" style="display:none;background:var(--green-deep);border-bottom:1px solid var(--border-gold);text-align:center;padding:0.45rem 1rem">
-  <button onclick="toggleIosPanel()" style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-deep);background:var(--gold);border:none;border-radius:3px;padding:0.45rem 1.1rem;cursor:pointer">🔔 Get Notified of New Posts</button>
+  <button onclick="toggleIosPanel()" style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.13em;color:var(--green-deep);background:var(--gold);border:none;border-radius:3px;padding:0.45rem 1.1rem;cursor:pointer">🔔 Get Notified of New Posts</button>
   <div id="ios-panel" style="display:none;margin-top:0.6rem;padding:0.65rem 0.75rem;background:rgba(0,0,0,0.25);border-radius:4px;text-align:left">
-    <p style="font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);margin-bottom:0.5rem">How to enable notifications on iPhone:</p>
+    <p style="font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.1em;color:var(--gold);margin-bottom:0.5rem">How to enable notifications on iPhone:</p>
     <p style="font-family:'EB Garamond',serif;font-size:0.85rem;color:var(--gold-light);line-height:1.6;margin-bottom:0.35rem">1. Tap <strong style="color:var(--gold)">Share ⎋</strong> at the bottom of Safari</p>
     <p style="font-family:'EB Garamond',serif;font-size:0.85rem;color:var(--gold-light);line-height:1.6;margin-bottom:0.35rem">2. Tap <strong style="color:var(--gold)">"Add to Home Screen"</strong></p>
     <p style="font-family:'EB Garamond',serif;font-size:0.85rem;color:var(--gold-light);line-height:1.6;margin-bottom:0.75rem">3. Come back to the site from the Home Screen icon, then tap the button below:</p>
-    <button onclick="subscribeToNotifications()" style="font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--green-deep);background:var(--gold);border:none;border-radius:3px;padding:0.4rem 1rem;cursor:pointer;margin-bottom:0.6rem">✓ I've done this — enable notifications</button><br>
-    <span onclick="document.getElementById('notif-ios-guide').style.display='none'" style="font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;color:var(--gold);opacity:0.5;cursor:pointer;text-decoration:underline">Dismiss</span>
+    <button onclick="subscribeToNotifications()" style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.1em;color:var(--green-deep);background:var(--gold);border:none;border-radius:3px;padding:0.4rem 1rem;cursor:pointer;margin-bottom:0.6rem">✓ I've done this — enable notifications</button><br>
+    <span onclick="document.getElementById('notif-ios-guide').style.display='none'" style="font-family:'Cinzel',serif;font-size:0.58rem;color:var(--gold);opacity:0.5;cursor:pointer;text-decoration:underline">Dismiss</span>
   </div>
 </div>
 <script>function toggleIosPanel(){var p=document.getElementById('ios-panel');p.style.display=p.style.display==='none'?'block':'none';}</script>
-<div id="notif-banner-subscribed" style="display:none;background:var(--green-deep);border-bottom:1px solid var(--border-gold);text-align:center;padding:0.5rem 1rem;font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--gold);">✓ You are subscribed to notifications &nbsp;·&nbsp; <span onclick="unsubscribeFromNotifications()" style="cursor:pointer;opacity:0.6;text-decoration:underline;font-size:0.66rem" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">Unsubscribe</span></div>
+<div id="notif-banner-subscribed" style="display:none;background:var(--green-deep);border-bottom:1px solid var(--border-gold);text-align:center;padding:0.5rem 1rem;font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.1em;color:var(--gold);">✓ You are subscribed to notifications &nbsp;·&nbsp; <span onclick="unsubscribeFromNotifications()" style="cursor:pointer;opacity:0.6;text-decoration:underline;font-size:0.58rem" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">Unsubscribe</span></div>
 
 <div class="main-wrap">
   <main class="content">
@@ -1065,7 +982,7 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
             <input type="text" id="comment-honeypot" name="website" autocomplete="off" tabindex="-1" style="position:absolute;left:-9999px;height:0;width:0;opacity:0;pointer-events:none" aria-hidden="true">
             <!-- Captcha: appears after 3 comments from this device -->
             <div id="captcha-wrap" style="display:none;margin-bottom:0.6rem">
-              <label style="font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--gold);display:block;margin-bottom:0.35rem" id="captcha-question"></label>
+              <label style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.08em;color:var(--gold);display:block;margin-bottom:0.35rem" id="captcha-question"></label>
               <div style="display:flex;gap:0.5rem;align-items:center">
                 <input type="number" id="captcha-input" placeholder="Your answer..." style="width:120px;padding:0.4rem 0.6rem;background:rgba(0,0,0,0.3);border:1px solid rgba(201,168,76,0.3);border-radius:2px;color:var(--gold-light);font-size:0.82rem" min="0">
                 <button class="btn btn-outline" style="font-size:0.65rem;padding:0.3rem 0.7rem" type="button" onclick="refreshCaptcha()">New question</button>
@@ -1121,7 +1038,7 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
         <div class="attachment-previews" id="att-previews"></div>
       </div>
       <div style="margin-bottom:0.75rem">
-        <label style="display:flex;align-items:center;gap:0.5rem;font-family:'EB Garamond',Georgia,serif;font-size:0.85rem;letter-spacing:0.04em;color:var(--text-light);cursor:pointer">
+        <label style="display:flex;align-items:center;gap:0.5rem;font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.1em;color:var(--text-light);cursor:pointer">
           <input type="checkbox" id="schedule-toggle" onchange="toggleSchedule()" style="accent-color:var(--gold)"> SCHEDULE FOR LATER
         </label>
         <div id="schedule-picker" style="display:none;margin-top:0.5rem">
@@ -1239,7 +1156,7 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
 <div class="theme-panel" id="theme-panel">
   <div class="theme-panel-title" id="theme-panel-title">Colour Theme</div>
   <!-- Owner: site default indicator -->
-  <div id="theme-owner-notice" style="display:none;font-size:0.82rem;font-family:'EB Garamond',Georgia,serif;color:var(--gold);opacity:0.8;margin-bottom:0.5rem;letter-spacing:0.04em">👑 You are setting the site default</div>
+  <div id="theme-owner-notice" style="display:none;font-size:0.62rem;font-family:'Cinzel',serif;color:var(--gold);opacity:0.8;margin-bottom:0.5rem;letter-spacing:0.08em">👑 You are setting the site default</div>
   <!-- Viewer: personal override indicator -->
   <div id="theme-personal-notice" style="display:none;font-size:0.62rem;font-style:italic;color:var(--gold-light);opacity:0.75;margin-bottom:0.5rem">Your personal theme (others unaffected)</div>
   <button class="theme-option" onclick="setTheme('')">
@@ -1294,10 +1211,10 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
     <button class="owner-notif-clear" onclick="clearAllNotifs()">Mark all read</button>
   </div>
   <div style="display:flex;gap:0;border-bottom:1px solid rgba(201,168,76,0.2);flex-shrink:0">
-    <button id="onf-all"      onclick="setOwnerNotifFilter('all')"     style="flex:1;background:rgba(201,168,76,0.15);border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);padding:0.4rem 0;cursor:pointer;border-bottom:2px solid var(--gold)">All</button>
-    <button id="onf-comment"  onclick="setOwnerNotifFilter('comment')" style="flex:1;background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Comments</button>
-    <button id="onf-reply"    onclick="setOwnerNotifFilter('reply')"   style="flex:1;background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Replies</button>
-    <button id="onf-like"     onclick="setOwnerNotifFilter('like')"    style="flex:1;background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Likes</button>
+    <button id="onf-all"      onclick="setOwnerNotifFilter('all')"     style="flex:1;background:rgba(201,168,76,0.15);border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold);padding:0.4rem 0;cursor:pointer;border-bottom:2px solid var(--gold)">All</button>
+    <button id="onf-comment"  onclick="setOwnerNotifFilter('comment')" style="flex:1;background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Comments</button>
+    <button id="onf-reply"    onclick="setOwnerNotifFilter('reply')"   style="flex:1;background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Replies</button>
+    <button id="onf-like"     onclick="setOwnerNotifFilter('like')"    style="flex:1;background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Likes</button>
   </div>
   <div class="owner-notif-list" id="owner-notif-list"></div>
 </div>
@@ -1313,9 +1230,9 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
     <button class="viewer-notif-clear" onclick="clearAllViewerNotifs()">Mark all read</button>
   </div>
   <div style="display:flex;gap:0;border-bottom:1px solid rgba(201,168,76,0.2);flex-shrink:0">
-    <button id="vnf-all"    onclick="setViewerNotifFilter('all')"   style="flex:1;background:rgba(201,168,76,0.15);border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);padding:0.4rem 0;cursor:pointer;border-bottom:2px solid var(--gold)">All</button>
-    <button id="vnf-reply"  onclick="setViewerNotifFilter('reply')" style="flex:1;background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Replies</button>
-    <button id="vnf-like"   onclick="setViewerNotifFilter('like')"  style="flex:1;background:none;border:none;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Likes</button>
+    <button id="vnf-all"    onclick="setViewerNotifFilter('all')"   style="flex:1;background:rgba(201,168,76,0.15);border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold);padding:0.4rem 0;cursor:pointer;border-bottom:2px solid var(--gold)">All</button>
+    <button id="vnf-reply"  onclick="setViewerNotifFilter('reply')" style="flex:1;background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Replies</button>
+    <button id="vnf-like"   onclick="setViewerNotifFilter('like')"  style="flex:1;background:none;border:none;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.08em;color:var(--gold-light);padding:0.4rem 0;cursor:pointer;opacity:0.6;border-bottom:2px solid transparent">Likes</button>
   </div>
   <div class="viewer-notif-list" id="viewer-notif-list"></div>
 </div>
@@ -1339,9 +1256,9 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
   <div class="modal-box" style="max-width:480px;text-align:left">
     <h3 style="text-align:center;margin-bottom:0.25rem">👑 Owner Panel</h3>
     <p style="text-align:center;margin-bottom:1.25rem">Manage who has admin access to your website.</p>
-    <div style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.5rem">Current Admin Passwords</div>
+    <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--green-mid);margin-bottom:0.5rem">Current Admin Passwords</div>
     <div id="admin-list" style="margin-bottom:1.25rem;min-height:2rem"></div>
-    <div style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.5rem">Add New Admin</div>
+    <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--green-mid);margin-bottom:0.5rem">Add New Admin</div>
     <input class="modal-input" type="text" id="new-admin-label" placeholder="Their name (e.g. Sister Fatima)…" style="text-align:left">
     <input class="modal-input" type="password" id="new-admin-pw" placeholder="Password to give them…" style="text-align:left" onkeydown="if(event.key==='Enter')addAdmin()">
     <div class="modal-error" id="new-admin-error" style="margin-top:-0.5rem"></div>
@@ -1354,8 +1271,8 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
     <!-- Banned Users section (visible to owner inside owner panel) -->
     <hr style="border:none;border-top:1px solid var(--border-gold);margin:1.25rem 0 1rem">
     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem">
-      <div style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid)">🚫 Banned Users</div>
-      <span id="owner-banned-count" style="font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;color:var(--text-light);font-style:italic"></span>
+      <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--green-mid)">🚫 Banned Users</div>
+      <span id="owner-banned-count" style="font-family:'Cinzel',serif;font-size:0.6rem;color:var(--text-light);font-style:italic"></span>
     </div>
     <div id="owner-banned-list" style="min-height:1.5rem;max-height:200px;overflow-y:auto"></div>
   </div>
@@ -1366,7 +1283,7 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
   <div class="modal-box" style="max-width:420px;text-align:left">
     <h3 style="text-align:center;margin-bottom:0.25rem">🚫 Banned Users</h3>
     <p style="text-align:center;margin-bottom:1rem;font-size:0.85rem;font-style:italic;color:var(--text-light)">Users banned from commenting. Click Unban to restore access.</p>
-    <div id="banned-panel-count" style="font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--text-light);margin-bottom:0.65rem;text-align:center"></div>
+    <div id="banned-panel-count" style="font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.08em;color:var(--text-light);margin-bottom:0.65rem;text-align:center"></div>
     <div id="banned-panel-list" style="min-height:2rem;max-height:260px;overflow-y:auto"></div>
     <div class="modal-btns" style="margin-top:1rem">
       <button class="btn btn-outline" onclick="closeModal('banned-panel-modal')">Close</button>
@@ -1379,11 +1296,11 @@ body{font-family:'EB Garamond','Amiri',Georgia,serif}
   <div class="modal-box" style="max-width:500px;text-align:left">
     <h3 style="text-align:center;margin-bottom:0.25rem">🕌 Upload Prayer Times</h3>
     <p style="text-align:center;margin-bottom:1rem">Paste the month's timetable as JSON. Each row needs: day, date, hijri, fajrS, fajrJ, sunrise, zuharS, zuharJ, asrS, asrJ, maghrib, ishaS, ishaJ.</p>
-    <div style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.35rem">Month <span style="font-weight:400;font-style:italic;color:var(--text-light)">(1–12)</span></div>
+    <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--green-mid);margin-bottom:0.35rem">Month <span style="font-weight:400;font-style:italic;color:var(--text-light)">(1–12)</span></div>
     <input class="modal-input" type="number" id="pt-month" min="1" max="12" placeholder="e.g. 6 for June…" style="text-align:left;max-width:140px">
-    <div style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.35rem">Year</div>
+    <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--green-mid);margin-bottom:0.35rem">Year</div>
     <input class="modal-input" type="number" id="pt-year" placeholder="e.g. 2026…" style="text-align:left;max-width:140px">
-    <div style="font-family:'EB Garamond',Georgia,serif;font-size:0.88rem;letter-spacing:0.04em;color:var(--green-mid);margin-bottom:0.35rem">Rows (JSON array)</div>
+    <div style="font-family:'Cinzel',serif;font-size:0.68rem;letter-spacing:0.1em;color:var(--green-mid);margin-bottom:0.35rem">Rows (JSON array)</div>
     <textarea class="form-textarea" id="pt-rows" style="min-height:160px;font-family:monospace;font-size:0.78rem" placeholder='[{"day":"SUN","date":1,"hijri":"1","fajrS":"3:45","fajrJ":"4:30","sunrise":"5:10","zuharS":"1:09","zuharJ":"2:00","asrS":"6:20","asrJ":"7:15","maghrib":"9:05","ishaS":"10:45","ishaJ":"11:00"}, …]'></textarea>
     <div class="modal-error" id="pt-error" style="margin-top:0.35rem"></div>
     <div class="modal-btns" style="margin-top:0.85rem">
@@ -1613,7 +1530,7 @@ async function submitLogin(){
 function renderAdminList(){
   const admins=getAdmins(), cont=document.getElementById('admin-list');
   if(!admins.length){ cont.innerHTML='<p style="font-style:italic;font-size:0.85rem;color:var(--text-light);text-align:center;padding:0.5rem 0">No admin passwords added yet.</p>'; return; }
-  cont.innerHTML=admins.map((a,i)=>`<div style="display:flex;align-items:center;gap:0.6rem;padding:0.4rem 0;border-bottom:1px solid var(--border-gold)"><span style="flex:1;font-family:'EB Garamond',Georgia,serif;font-size:0.98rem;color:var(--green-deep)">${esc(a.label)}</span><span style="font-size:0.78rem;color:var(--text-light);font-style:italic">••••••••</span><button class="btn btn-danger" style="padding:2px 8px;font-size:0.62rem" onclick="removeAdmin(${i})">Remove</button></div>`).join('');
+  cont.innerHTML=admins.map((a,i)=>`<div style="display:flex;align-items:center;gap:0.6rem;padding:0.4rem 0;border-bottom:1px solid var(--border-gold)"><span style="flex:1;font-family:'Cinzel',serif;font-size:0.75rem;color:var(--green-deep)">${esc(a.label)}</span><span style="font-size:0.78rem;color:var(--text-light);font-style:italic">••••••••</span><button class="btn btn-danger" style="padding:2px 8px;font-size:0.62rem" onclick="removeAdmin(${i})">Remove</button></div>`).join('');
   // Also render banned list in owner panel
   renderBannedPanel('owner-banned-list','owner-banned-count');
 }
@@ -1836,7 +1753,7 @@ function renderAttPreviews(){
       return `<div class="att-preview" style="position:relative">
         <img src="${a.url||a.dataUrl}" alt="${esc(a.name)}" style="object-position:${a.thumbPosition||'50% 50%'}">
         <button class="att-remove" onclick="removeAtt(${i})">✕</button>
-        <button onclick="openThumbFocus(${i})" style="position:absolute;bottom:4px;left:4px;background:rgba(0,0,0,0.65);border:1px solid rgba(255,255,255,0.4);border-radius:2px;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:white;padding:2px 6px;cursor:pointer;${focusStyle}">${focusLabel}</button>
+        <button onclick="openThumbFocus(${i})" style="position:absolute;bottom:4px;left:4px;background:rgba(0,0,0,0.65);border:1px solid rgba(255,255,255,0.4);border-radius:2px;font-family:'Cinzel',serif;font-size:0.55rem;letter-spacing:0.07em;color:white;padding:2px 6px;cursor:pointer;${focusStyle}">${focusLabel}</button>
       </div>`;
     }
     return `<div class="att-preview file-prev">📄<span title="${esc(a.name)}">${esc(a.name.length>18?a.name.substring(0,16)+'…':a.name)}</span><button class="att-remove" style="position:static;margin-left:auto" onclick="removeAtt(${i})">✕</button></div>`;
@@ -2053,7 +1970,7 @@ function renderList(filtered){
     const isScheduledDraft = p.scheduled && !p.published;
     return `<div class="blog-card${isScheduledDraft?' scheduled-draft':''}" onclick="openPost('${p.id}')">
       ${thumbSrc?`<img class="blog-card-thumb" src="${thumbSrc}" alt="" style="object-position:${thumbPos}">`:'' }
-      ${isScheduledDraft?`<div style="display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;background:var(--gold);color:var(--green-deep);padding:0.2rem 0.5rem;border-radius:2px;margin-bottom:0.4rem">⏰ SCHEDULED — ${new Date(p.date).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}</div>`:''}
+      ${isScheduledDraft?`<div style="display:inline-block;font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.1em;background:var(--gold);color:var(--green-deep);padding:0.2rem 0.5rem;border-radius:2px;margin-bottom:0.4rem">⏰ SCHEDULED — ${new Date(p.date).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}</div>`:''}
       <div class="blog-card-category">${(p.categories&&p.categories.length)?p.categories.join(' · '):'General'}</div>
       <div class="blog-card-title">${esc(p.title)}</div>
       <div class="blog-card-meta">${fmtDate(p.date)}${(p.edited&&p.id!=='1748722800000')?' · Edited '+fmtDate(p.edited):''}</div>
@@ -2522,7 +2439,7 @@ function _renderPrayerBar(){
   const pvals=[row.fajrS,row.zuharS,row.asrS,row.maghrib,row.ishaS];
   const sideWidget=document.getElementById('sidebar-prayer-widget');
   if(sideWidget) sideWidget.innerHTML=pnames.map((n,i)=>
-    `<div style="display:flex;justify-content:space-between;padding:0.2rem 0;border-bottom:1px solid var(--border-gold);font-size:0.85rem"><span style="color:var(--text-mid)">${n}</span><span style="font-family:'EB Garamond',Georgia,serif;font-size:1.07rem;color:var(--green-deep)">${pvals[i]}</span></div>`
+    `<div style="display:flex;justify-content:space-between;padding:0.2rem 0;border-bottom:1px solid var(--border-gold);font-size:0.85rem"><span style="color:var(--text-mid)">${n}</span><span style="font-family:'Cinzel',serif;font-size:0.82rem;color:var(--green-deep)">${pvals[i]}</span></div>`
   ).join('')+'<div style="font-size:0.72rem;color:var(--text-light);font-style:italic;margin-top:0.4rem;text-align:center">Ghamkol Sharif — Start times</div>';
 
   // Highlight current prayer in bar
@@ -2833,7 +2750,7 @@ function renderSalawatGrid(){
         <span class="salawat-icon">${esc(item.icon)}</span>
         <span class="salawat-name">${esc(item.name)}</span>
         <span class="salawat-sub">${esc(item.sub||'')}</span>
-        <span style="font-size:0.85rem;font-family:'EB Garamond',Georgia,serif;color:var(--gold-dark);margin-top:3px;letter-spacing:0.04em">VIEW TEXT</span>
+        <span style="font-size:0.65rem;font-family:'Cinzel',serif;color:var(--gold-dark);margin-top:3px;letter-spacing:0.06em">VIEW TEXT</span>
       </div>`;
     }
     return `<a class="salawat-card" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" style="position:relative">
@@ -3214,8 +3131,8 @@ function renderComments(postId){
       const isOwnerReply = r.role === 'owner';
       const isAdminReply = r.role === 'admin';
       const adminReplyBtns = isLoggedIn() ? `<div class="reply-admin-actions">
-        <button class="comment-ban-btn" onclick="banCommenter('${esc(r.author)}')" style="font-size:0.66rem;padding:0.15rem 0.5rem">${rBanned?'🔓 Unban':'🚫 Ban'}</button>
-        <button class="comment-del-btn" onclick="deleteComment('${r.id}')" style="font-size:0.66rem;padding:0.15rem 0.5rem">🗑</button>
+        <button class="comment-ban-btn" onclick="banCommenter('${esc(r.author)}')" style="font-size:0.55rem;padding:0.15rem 0.5rem">${rBanned?'🔓 Unban':'🚫 Ban'}</button>
+        <button class="comment-del-btn" onclick="deleteComment('${r.id}')" style="font-size:0.55rem;padding:0.15rem 0.5rem">🗑</button>
       </div>` : '';
       return `<div class="reply-item${rBanned?' banned-comment':''}${isOwnerReply?' is-owner':isAdminReply?' is-admin':''}">
         <span class="reply-author">${esc(r.author)}</span>${roleBadgeHtml(r.role)}<span class="reply-date">${fmtDate(r.date)}</span>
@@ -3399,7 +3316,7 @@ function renderBannedPanel(listId, countId){
   listEl.innerHTML = banned.map((name,i) => `
     <div style="display:flex;align-items:center;gap:0.6rem;padding:0.5rem 0;border-bottom:1px solid var(--border-gold)">
       <span style="font-size:0.85rem">🚫</span>
-      <span style="flex:1;font-family:'EB Garamond',Georgia,serif;font-size:0.98rem;color:var(--text-dark)">${esc(name)}</span>
+      <span style="flex:1;font-family:'Cinzel',serif;font-size:0.75rem;color:var(--text-dark)">${esc(name)}</span>
       <button class="btn btn-outline" style="padding:2px 10px;font-size:0.62rem;border-color:var(--green-mid);color:var(--green-mid)" onclick="unbanFromPanel(${i},'${listId}','${countId}')">🔓 Unban</button>
     </div>`).join('');
 }
@@ -4101,7 +4018,7 @@ document.addEventListener('click', e=>{
       <span style="flex:1;height:1px;background:var(--gold);display:block;max-width:120px;animation:footerLineGlow 3.5s ease-in-out infinite"></span>
     </div>
     <!-- "crafted by" label -->
-    <p style="font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.6;margin-bottom:0.55rem">Crafted &amp; Maintained by</p>
+    <p style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.22em;color:var(--gold);opacity:0.6;text-transform:uppercase;margin-bottom:0.55rem">Crafted &amp; Maintained by</p>
     <!-- Arabic title -->
     <p style="font-family:'Amiri',serif;font-size:1.45rem;color:var(--gold-light);line-height:1.5;margin-bottom:0.3rem;direction:rtl;animation:footerArabicPulse 3.5s ease-in-out infinite">
       غُلامِ خاکِ نعلینِ شریف
@@ -4111,25 +4028,25 @@ document.addEventListener('click', e=>{
       Ghulām-e-Khaak-e-Na'layn Sharīf
     </p>
     <!-- name -->
-    <p style="font-family:'EB Garamond',Georgia,serif;font-size:1.17rem;color:var(--gold);letter-spacing:0.04em;font-weight:500;margin-bottom:1.1rem;animation:footerGoldPulse 3.5s ease-in-out infinite;animation-delay:0.8s">
+    <p style="font-family:'Cinzel',serif;font-size:0.9rem;color:var(--gold);letter-spacing:0.12em;font-weight:600;margin-bottom:1.1rem;animation:footerGoldPulse 3.5s ease-in-out infinite;animation-delay:0.8s">
       Sarmad <span style="opacity:0.65;font-weight:400">(SMZ)</span>
     </p>
     <!-- bottom divider -->
     <div style="display:flex;align-items:center;justify-content:center;gap:0.75rem;margin-bottom:0.9rem">
       <span style="flex:1;height:1px;background:var(--gold);display:block;max-width:80px;animation:footerLineGlow 3.5s ease-in-out infinite;animation-delay:0.5s"></span>
-      <span style="color:var(--gold);font-size:0.66rem;opacity:0.45">◆</span>
+      <span style="color:var(--gold);font-size:0.6rem;opacity:0.45">◆</span>
       <span style="flex:1;height:1px;background:var(--gold);display:block;max-width:80px;animation:footerLineGlow 3.5s ease-in-out infinite;animation-delay:0.5s"></span>
     </div>
     <!-- copyright -->
-    <p style="font-family:'EB Garamond',Georgia,serif;font-size:0.86rem;letter-spacing:0.04em;color:var(--gold);opacity:0.4">
+    <p style="font-family:'Cinzel',serif;font-size:0.58rem;letter-spacing:0.1em;color:var(--gold);opacity:0.4">
       &copy; <span id="footer-year"></span> &nbsp;·&nbsp; All Rights Reserved
     </p>
   <!-- Notification Subscribe Button -->
   <div style="margin-top:1.4rem">
-    <button id="notif-subscribe-btn" onclick="subscribeToNotifications()" style="display:none;font-family:'EB Garamond',Georgia,serif;font-size:0.91rem;letter-spacing:0.04em;color:var(--green-deep);background:var(--gold);border:none;border-radius:4px;padding:0.55rem 1.2rem;cursor:pointer;opacity:0.85;transition:opacity 0.2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.85">
+    <button id="notif-subscribe-btn" onclick="subscribeToNotifications()" style="display:none;font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.15em;color:var(--green-deep);background:var(--gold);border:none;border-radius:4px;padding:0.55rem 1.2rem;cursor:pointer;opacity:0.85;transition:opacity 0.2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.85">
       🔔 Get Notified of New Posts
     </button>
-    <p id="notif-subscribed-msg" style="display:none;font-family:'EB Garamond',Georgia,serif;font-size:0.82rem;letter-spacing:0.04em;color:var(--gold);opacity:0.7">✓ You are subscribed to notifications</p>
+    <p id="notif-subscribed-msg" style="display:none;font-family:'Cinzel',serif;font-size:0.62rem;letter-spacing:0.1em;color:var(--gold);opacity:0.7">✓ You are subscribed to notifications</p>
   </div>
   </div>
 </footer>

@@ -1089,7 +1089,7 @@ footer .footer-name{font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0
       <div class="page-title" style="font-size:0.85rem;margin-bottom:0.75rem">Today's Prayer Times</div>
       <div class="prayer-today" id="prayer-today-cards"></div>
 
-      <div class="timetable-month-label" id="timetable-month-label">June 2026 — Full Timetable</div>
+      <div class="timetable-month-label" id="timetable-month-label">December 2026 — Full Timetable</div>
       <div class="prayer-table-wrap">
         <table class="prayer-table" id="prayer-table">
           <thead>
@@ -2297,40 +2297,41 @@ async function togglePin(id){
 // Falls back to built-in data if Supabase unavailable.
 // ════════════════════════════════════════════════
 
-// Built-in fallback: June 2026 (Ghamkol Sharif — official)
+// Built-in fallback: December 2026 (Ghamkol Sharif — official)
 const PRAYER_FALLBACK = {
-  month: 'June', year: 2026,
+  month: 'December', year: 2026,
   rows: [
-    {day:'MON',date:1,hijri:'15',fajrS:'2:43',fajrJ:'4:00',sunrise:'4:51',zuharS:'1:10',zuharJ:'2:00',asrS:'6:40',asrJ:'7:15',maghrib:'9:23',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'TUE',date:2,hijri:'16',fajrS:'2:41',fajrJ:'4:00',sunrise:'4:50',zuharS:'1:11',zuharJ:'2:00',asrS:'6:41',asrJ:'7:15',maghrib:'9:25',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'WED',date:3,hijri:'17',fajrS:'2:39',fajrJ:'4:00',sunrise:'4:49',zuharS:'1:11',zuharJ:'2:00',asrS:'6:41',asrJ:'7:15',maghrib:'9:26',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'THU',date:4,hijri:'18',fajrS:'2:37',fajrJ:'4:00',sunrise:'4:49',zuharS:'1:11',zuharJ:'2:00',asrS:'6:42',asrJ:'7:15',maghrib:'9:27',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'FRI',date:5,hijri:'19',fajrS:'2:35',fajrJ:'4:00',sunrise:'4:48',zuharS:'1:11',zuharJ:'2:00',asrS:'6:43',asrJ:'7:15',maghrib:'9:28',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SAT',date:6,hijri:'20',fajrS:'2:33',fajrJ:'4:00',sunrise:'4:47',zuharS:'1:11',zuharJ:'2:00',asrS:'6:43',asrJ:'7:15',maghrib:'9:29',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SUN',date:7,hijri:'21',fajrS:'2:32',fajrJ:'4:00',sunrise:'4:47',zuharS:'1:11',zuharJ:'2:00',asrS:'6:44',asrJ:'7:15',maghrib:'9:29',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'MON',date:8,hijri:'22',fajrS:'2:30',fajrJ:'4:00',sunrise:'4:46',zuharS:'1:12',zuharJ:'2:00',asrS:'6:44',asrJ:'7:15',maghrib:'9:30',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'TUE',date:9,hijri:'23',fajrS:'2:29',fajrJ:'4:00',sunrise:'4:46',zuharS:'1:12',zuharJ:'2:00',asrS:'6:45',asrJ:'7:15',maghrib:'9:31',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'WED',date:10,hijri:'24',fajrS:'2:27',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:12',zuharJ:'2:00',asrS:'6:45',asrJ:'7:15',maghrib:'9:32',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'THU',date:11,hijri:'25',fajrS:'2:26',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:12',zuharJ:'2:00',asrS:'6:46',asrJ:'7:15',maghrib:'9:33',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'FRI',date:12,hijri:'26',fajrS:'2:25',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:12',zuharJ:'2:00',asrS:'6:46',asrJ:'7:15',maghrib:'9:33',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SAT',date:13,hijri:'27',fajrS:'2:24',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:13',zuharJ:'2:00',asrS:'6:47',asrJ:'7:15',maghrib:'9:34',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SUN',date:14,hijri:'28',fajrS:'2:23',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:13',zuharJ:'2:00',asrS:'6:47',asrJ:'7:15',maghrib:'9:35',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'MON',date:15,hijri:'29',fajrS:'2:22',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:13',zuharJ:'2:00',asrS:'6:48',asrJ:'7:15',maghrib:'9:35',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'TUE',date:16,hijri:'30',fajrS:'2:22',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:13',zuharJ:'2:00',asrS:'6:48',asrJ:'7:15',maghrib:'9:36',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'WED',date:17,hijri:'Muharram',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:14',zuharJ:'2:00',asrS:'6:48',asrJ:'7:15',maghrib:'9:36',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'THU',date:18,hijri:'2',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:14',zuharJ:'2:00',asrS:'6:49',asrJ:'7:15',maghrib:'9:36',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'FRI',date:19,hijri:'3',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:14',zuharJ:'2:00',asrS:'6:49',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SAT',date:20,hijri:'4',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:44',zuharS:'1:14',zuharJ:'2:00',asrS:'6:49',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SUN',date:21,hijri:'5',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:14',zuharJ:'2:00',asrS:'6:49',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'MON',date:22,hijri:'6',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:15',zuharJ:'2:00',asrS:'6:49',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'TUE',date:23,hijri:'7',fajrS:'2:21',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:15',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:38',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'WED',date:24,hijri:'8',fajrS:'2:22',fajrJ:'4:00',sunrise:'4:45',zuharS:'1:15',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:38',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'THU',date:25,hijri:'9',fajrS:'2:23',fajrJ:'4:00',sunrise:'4:46',zuharS:'1:15',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:38',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'FRI',date:26,hijri:'10',fajrS:'2:24',fajrJ:'4:00',sunrise:'4:46',zuharS:'1:15',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:38',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SAT',date:27,hijri:'11',fajrS:'2:25',fajrJ:'4:00',sunrise:'4:47',zuharS:'1:16',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'SUN',date:28,hijri:'12',fajrS:'2:26',fajrJ:'4:00',sunrise:'4:47',zuharS:'1:16',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'MON',date:29,hijri:'13',fajrS:'2:27',fajrJ:'4:00',sunrise:'4:48',zuharS:'1:16',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
-    {day:'TUE',date:30,hijri:'14',fajrS:'2:28',fajrJ:'4:00',sunrise:'4:49',zuharS:'1:16',zuharJ:'2:00',asrS:'6:50',asrJ:'7:15',maghrib:'9:37',ishaS:'10:45',ishaJ:'11:00'},
+    {day:'TUE',date:1,hijri:'20',fajrS:'6:28',fajrJ:'7:00',sunrise:'7:55',zuharS:'12:02',zuharJ:'1:00',asrS:'2:10',asrJ:'3:00',maghrib:'4:00',ishaS:'5:55',ishaJ:'7:15'},
+    {day:'WED',date:2,hijri:'21',fajrS:'6:29',fajrJ:'7:00',sunrise:'7:57',zuharS:'12:02',zuharJ:'1:00',asrS:'2:10',asrJ:'3:00',maghrib:'4:00',ishaS:'5:55',ishaJ:'7:15'},
+    {day:'THU',date:3,hijri:'22',fajrS:'6:31',fajrJ:'7:00',sunrise:'7:58',zuharS:'12:02',zuharJ:'1:00',asrS:'2:09',asrJ:'3:00',maghrib:'3:59',ishaS:'5:55',ishaJ:'7:15'},
+    {day:'FRI',date:4,hijri:'23',fajrS:'6:32',fajrJ:'7:00',sunrise:'7:59',zuharS:'12:03',zuharJ:'1:00',asrS:'2:08',asrJ:'3:00',maghrib:'3:59',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'SAT',date:5,hijri:'24',fajrS:'6:33',fajrJ:'7:00',sunrise:'8:01',zuharS:'12:03',zuharJ:'1:00',asrS:'2:08',asrJ:'3:00',maghrib:'3:58',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'SUN',date:6,hijri:'25',fajrS:'6:34',fajrJ:'7:00',sunrise:'8:02',zuharS:'12:04',zuharJ:'1:00',asrS:'2:08',asrJ:'3:00',maghrib:'3:58',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'MON',date:7,hijri:'26',fajrS:'6:35',fajrJ:'7:00',sunrise:'8:03',zuharS:'12:04',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'TUE',date:8,hijri:'27',fajrS:'6:36',fajrJ:'7:00',sunrise:'8:04',zuharS:'12:05',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'WED',date:9,hijri:'28',fajrS:'6:37',fajrJ:'7:00',sunrise:'8:06',zuharS:'12:05',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'THU',date:10,hijri:'29',fajrS:'6:38',fajrJ:'7:00',sunrise:'8:07',zuharS:'12:05',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'FRI',date:11,hijri:'Rajab',fajrS:'6:39',fajrJ:'7:00',sunrise:'8:08',zuharS:'12:06',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:56',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'SAT',date:12,hijri:'2',fajrS:'6:40',fajrJ:'7:00',sunrise:'8:09',zuharS:'12:06',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:56',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'SUN',date:13,hijri:'3',fajrS:'6:41',fajrJ:'7:00',sunrise:'8:10',zuharS:'12:07',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:56',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'MON',date:14,hijri:'4',fajrS:'6:42',fajrJ:'7:00',sunrise:'8:11',zuharS:'12:07',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:56',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'TUE',date:15,hijri:'5',fajrS:'6:43',fajrJ:'7:00',sunrise:'8:12',zuharS:'12:08',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'WED',date:16,hijri:'6',fajrS:'6:43',fajrJ:'7:00',sunrise:'8:13',zuharS:'12:08',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:54',ishaJ:'7:15'},
+    {day:'THU',date:17,hijri:'7',fajrS:'6:44',fajrJ:'7:00',sunrise:'8:13',zuharS:'12:09',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:55',ishaJ:'7:15'},
+    {day:'FRI',date:18,hijri:'8',fajrS:'6:45',fajrJ:'7:00',sunrise:'8:14',zuharS:'12:09',zuharJ:'1:00',asrS:'2:07',asrJ:'3:00',maghrib:'3:57',ishaS:'5:55',ishaJ:'7:15'},
+    {day:'SAT',date:19,hijri:'9',fajrS:'6:45',fajrJ:'7:00',sunrise:'8:15',zuharS:'12:10',zuharJ:'1:00',asrS:'2:08',asrJ:'3:00',maghrib:'3:58',ishaS:'5:55',ishaJ:'7:15'},
+    {day:'SUN',date:20,hijri:'10',fajrS:'6:46',fajrJ:'7:00',sunrise:'8:15',zuharS:'12:10',zuharJ:'1:00',asrS:'2:08',asrJ:'3:00',maghrib:'3:58',ishaS:'5:56',ishaJ:'7:15'},
+    {day:'MON',date:21,hijri:'11',fajrS:'6:46',fajrJ:'7:00',sunrise:'8:16',zuharS:'12:11',zuharJ:'1:00',asrS:'2:09',asrJ:'3:00',maghrib:'3:59',ishaS:'5:56',ishaJ:'7:15'},
+    {day:'TUE',date:22,hijri:'12',fajrS:'6:47',fajrJ:'7:00',sunrise:'8:16',zuharS:'12:11',zuharJ:'1:00',asrS:'2:09',asrJ:'3:00',maghrib:'3:59',ishaS:'5:57',ishaJ:'7:15'},
+    {day:'WED',date:23,hijri:'13',fajrS:'6:47',fajrJ:'7:00',sunrise:'8:17',zuharS:'12:12',zuharJ:'1:00',asrS:'2:10',asrJ:'3:00',maghrib:'4:00',ishaS:'5:57',ishaJ:'7:15'},
+    {day:'THU',date:24,hijri:'14',fajrS:'6:48',fajrJ:'7:00',sunrise:'8:17',zuharS:'12:12',zuharJ:'1:00',asrS:'2:10',asrJ:'3:00',maghrib:'4:00',ishaS:'5:58',ishaJ:'7:15'},
+    {day:'FRI',date:25,hijri:'15',fajrS:'6:48',fajrJ:'7:00',sunrise:'8:17',zuharS:'12:13',zuharJ:'1:00',asrS:'2:11',asrJ:'3:00',maghrib:'4:01',ishaS:'5:59',ishaJ:'7:15'},
+    {day:'SAT',date:26,hijri:'16',fajrS:'6:48',fajrJ:'7:00',sunrise:'8:18',zuharS:'12:13',zuharJ:'1:00',asrS:'2:12',asrJ:'3:00',maghrib:'4:02',ishaS:'5:59',ishaJ:'7:15'},
+    {day:'SUN',date:27,hijri:'17',fajrS:'6:49',fajrJ:'7:00',sunrise:'8:18',zuharS:'12:14',zuharJ:'1:00',asrS:'2:12',asrJ:'3:00',maghrib:'4:02',ishaS:'6:00',ishaJ:'7:15'},
+    {day:'MON',date:28,hijri:'18',fajrS:'6:49',fajrJ:'7:00',sunrise:'8:18',zuharS:'12:14',zuharJ:'1:00',asrS:'2:13',asrJ:'3:00',maghrib:'4:03',ishaS:'6:01',ishaJ:'7:15'},
+    {day:'TUE',date:29,hijri:'19',fajrS:'6:49',fajrJ:'7:00',sunrise:'8:18',zuharS:'12:15',zuharJ:'1:00',asrS:'2:14',asrJ:'3:00',maghrib:'4:04',ishaS:'6:02',ishaJ:'7:15'},
+    {day:'WED',date:30,hijri:'20',fajrS:'6:49',fajrJ:'7:00',sunrise:'8:18',zuharS:'12:15',zuharJ:'1:00',asrS:'2:15',asrJ:'3:00',maghrib:'4:05',ishaS:'6:02',ishaJ:'7:15'},
+    {day:'THU',date:31,hijri:'21',fajrS:'6:49',fajrJ:'7:00',sunrise:'8:18',zuharS:'12:16',zuharJ:'1:00',asrS:'2:16',asrJ:'3:00',maghrib:'4:06',ishaS:'6:03',ishaJ:'7:15'},
   ]
 };
 
